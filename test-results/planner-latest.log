@@ -1,0 +1,5 @@
+
+> bulba-ai@1.0.0 test:planner
+> node scripts/test-planner.js
+
+Все тесты планировщика пройдены ✅

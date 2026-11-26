@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "owner": {
+    "name": "0_Nexis",
+    "since": "2026-10-30T17:48:19.154Z",
+    "note": "из config.json"
+  },
+  "base": null,
+  "facts": {},
+  "history": [],
+  "tasks": [],
+  "stats": {
+    "deaths": 0,
+    "sessions": 6,
+    "tasksDone": 0,
+    "tasksFailed": 0,
+    "blocksMined": 0
+  },
+  "lastSession": "2026-10-30T17:48:19.154Z"
+}

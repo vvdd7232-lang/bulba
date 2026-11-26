@@ -1,0 +1,194 @@
+{
+  "version": "1.21.11",
+  "startedAt": "2026-10-31T13:11:27.914Z",
+  "expected": 71,
+  "origin": {
+    "x": 200,
+    "y": 120,
+    "z": 200
+  },
+  "startInside": false,
+  "checks": [
+    {
+      "label": "после стройки и ожидания обновлений",
+      "present": 71,
+      "expected": 71,
+      "phases": [
+        {
+          "name": "стены (слой 1)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 2)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 3)",
+          "present": 16,
+          "expected": 16
+        },
+        {
+          "name": "крыша",
+          "present": 25,
+          "expected": 25
+        }
+      ],
+      "missing": []
+    },
+    {
+      "label": "после ремонта двух клеток",
+      "present": 71,
+      "expected": 71,
+      "phases": [
+        {
+          "name": "стены (слой 1)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 2)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 3)",
+          "present": 16,
+          "expected": 16
+        },
+        {
+          "name": "крыша",
+          "present": 25,
+          "expected": 25
+        }
+      ],
+      "missing": []
+    },
+    {
+      "label": "после установки двери",
+      "present": 71,
+      "expected": 71,
+      "phases": [
+        {
+          "name": "стены (слой 1)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 2)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 3)",
+          "present": 16,
+          "expected": 16
+        },
+        {
+          "name": "крыша",
+          "present": 25,
+          "expected": 25
+        }
+      ],
+      "missing": []
+    },
+    {
+      "label": "после ночного ожидания",
+      "present": 71,
+      "expected": 71,
+      "phases": [
+        {
+          "name": "стены (слой 1)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 2)",
+          "present": 15,
+          "expected": 15
+        },
+        {
+          "name": "стены (слой 3)",
+          "present": 16,
+          "expected": 16
+        },
+        {
+          "name": "крыша",
+          "present": 25,
+          "expected": 25
+        }
+      ],
+      "missing": []
+    }
+  ],
+  "buildMs": 116545,
+  "buildResult": {
+    "ok": true,
+    "complete": true,
+    "structure": "shelter",
+    "placed": 71,
+    "present": 71,
+    "expected": 71,
+    "missing": 0,
+    "phases": [
+      {
+        "name": "стены (слой 1)",
+        "block": "oak_planks",
+        "count": 15,
+        "present": 15,
+        "placed": 15,
+        "missing": 0,
+        "optional": false
+      },
+      {
+        "name": "стены (слой 2)",
+        "block": "oak_planks",
+        "count": 15,
+        "present": 15,
+        "placed": 15,
+        "missing": 0,
+        "optional": false
+      },
+      {
+        "name": "стены (слой 3)",
+        "block": "oak_planks",
+        "count": 16,
+        "present": 16,
+        "placed": 16,
+        "missing": 0,
+        "optional": false
+      },
+      {
+        "name": "крыша",
+        "block": "oak_planks",
+        "count": 25,
+        "present": 25,
+        "placed": 25,
+        "missing": 0,
+        "optional": false
+      }
+    ],
+    "origin": {
+      "x": 200,
+      "y": 120,
+      "z": 200
+    }
+  },
+  "repeated": {
+    "placed": 0,
+    "present": 71
+  },
+  "repaired": {
+    "placed": 2,
+    "present": 71
+  },
+  "door": true,
+  "finished": "Построил домик 5×5 из дубовые доски",
+  "night": {
+    "nextGoal": "night",
+    "reason": "ночь длинная"
+  },
+  "ok": true,
+  "finishedAt": "2026-10-31T13:14:13.597Z"
+}

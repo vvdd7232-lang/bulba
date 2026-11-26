@@ -1,0 +1,42 @@
+{
+  "name": "bulba-ai",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node scripts/launch.js",
+    "start:bot": "node src/index.js",
+    "doctor": "node scripts/launch.js --doctor",
+    "test": "node scripts/self-test.js",
+    "test:planner": "node scripts/test-planner.js",
+    "check:ollama": "node scripts/check-ollama.js",
+    "test:e2e": "node scripts/e2e-server.js",
+    "test:agent": "node scripts/e2e-agent.js",
+    "test:chat": "node scripts/e2e-chat.js",
+    "probe": "node scripts/probe.js",
+    "prompt": "node scripts/prompt-preview.js",
+    "servers": "node scripts/servers.js",
+    "setup": "node scripts/setup.js",
+    "mock:coder": "node scripts/mock-coder-ollama.js",
+    "test:build": "node scripts/e2e-build.js",
+    "test:navigation": "node scripts/e2e-navigation.js",
+    "test:navigation:unit": "node scripts/test-navigation.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "BULBA AI — автономный ИИ-напарник для Minecraft 1.21.11 (Mineflayer + Ollama)",
+  "dependencies": {
+    "minecraft-data": "^3.119.0",
+    "mineflayer": "^4.39.0",
+    "mineflayer-collectblock": "^1.6.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "ollama": "^0.6.4"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "devDependencies": {
+    "rcon-client": "^4.2.5"
+  }
+}

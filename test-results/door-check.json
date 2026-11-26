@@ -1,0 +1,19 @@
+{
+  "version": "1.21.11",
+  "at": "2026-10-31T13:15:42.724Z",
+  "tests": [
+    {
+      "name": "проход через закрытую деревянную дверь",
+      "ok": true,
+      "ms": 9300,
+      "detail": {
+        "ok": true,
+        "reason": "arrived",
+        "restarts": 1,
+        "ms": 8629,
+        "visitedNodes": 102
+      }
+    }
+  ],
+  "ok": true
+}

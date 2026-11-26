@@ -1,0 +1,33 @@
+{
+  "version": "1.21.11",
+  "at": "2026-10-31T13:07:06.867Z",
+  "tests": [
+    {
+      "name": "установка блока с другой стороны стены",
+      "ok": true,
+      "ms": 4801,
+      "detail": {
+        "placed": 1
+      }
+    },
+    {
+      "name": "недоступный блок запоминается без повторного поиска",
+      "ok": true,
+      "ms": 6554,
+      "detail": {
+        "firstMs": 5946,
+        "repeatMs": 1,
+        "firstRoute": {
+          "label": "подход к видимой поверхности",
+          "ok": false,
+          "reason": "no_path",
+          "restarts": 1,
+          "ms": 5938,
+          "visitedNodes": 1241
+        },
+        "cooldown": true
+      }
+    }
+  ],
+  "ok": true
+}

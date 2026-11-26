@@ -1,0 +1,13 @@
+v22.23.4
+npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+npm warn deprecated uuid@10.0.0: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+
+added 98 packages in 4s
+bulba-ai@1.0.0 /home/user
++-- minecraft-data@3.119.0
++-- mineflayer-collectblock@1.6.0
++-- mineflayer-pathfinder@2.4.5
++-- mineflayer@4.39.0
++-- ollama@0.6.4
+`-- rcon-client@4.2.5
+

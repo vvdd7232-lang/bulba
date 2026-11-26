@@ -1,0 +1,95 @@
+{
+  "server": null,
+  "host": "localhost",
+  "port": 25565,
+  "username": "bulba_king",
+  "auth": "offline",
+  "version": "1.21.11",
+  "owner": "0_Nexis",
+  "joinCommands": [],
+  "logLevel": "info",
+  "memoryFile": "data/memory.json",
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "model": "qwen2.5-coder:3b",
+    "temperature": 0.35,
+    "plannerTemperature": 0.1,
+    "numCtx": 6144,
+    "numPredict": 512,
+    "timeoutMs": 120000,
+    "keepAlive": "20m"
+  },
+  "agent": {
+    "maxSteps": 20,
+    "maxToolCalls": 30,
+    "maxToolCallsPerStep": 3,
+    "taskTimeoutMs": 900000,
+    "taskAttempts": 2,
+    "historyMessages": 12,
+    "stateHistoryLimit": 40,
+    "historyCharBudget": 5000
+  },
+  "actions": {
+    "mineRadius": 48,
+    "maxMineRadius": 128,
+    "pathTimeoutMs": 90000,
+    "collectTimeoutMs": 25000,
+    "giveDistance": 3,
+    "followDistance": 2,
+    "exploreRadius": 32,
+    "buildMaxBlocks": 128,
+    "buildReach": 4
+  },
+  "survival": {
+    "eatAtFood": 16,
+    "criticalHealth": 7,
+    "fleeDistance": 20,
+    "tickMs": 3000,
+    "stuckTimeoutMs": 180000
+  },
+  "autonomy": {
+    "enabled": true,
+    "idleIntervalMs": 60000,
+    "startDelayMs": 45000,
+    "maxTaskMs": 240000,
+    "chatReports": true,
+    "useLLM": true
+  },
+  "life": {
+    "enabled": true,
+    "shelterSize": 5,
+    "shelterHeight": 3,
+    "pauseMs": 8000,
+    "maxGoalMs": 600000,
+    "chatReports": true
+  },
+  "fallbackBrain": true,
+  "launch": {
+    "autoInstall": true,
+    "autoStartOllama": true,
+    "checkServer": true,
+    "pullModel": false
+  },
+  "profiles": [
+    {
+      "name": "Локальный",
+      "host": "localhost",
+      "port": 25565,
+      "version": "1.21.11",
+      "username": "bulba_king"
+    }
+  ],
+  "lastProfile": null,
+  "ownerWatch": {
+    "enabled": false,
+    "servers": [],
+    "intervalMs": 60000,
+    "autoSwitch": true
+  },
+  "follow": {
+    "enabled": false,
+    "distance": 3,
+    "portals": true,
+    "afterDeath": true
+  }
+}

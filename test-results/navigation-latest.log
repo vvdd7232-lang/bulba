@@ -1,0 +1,22 @@
+13:23:01.069 [INFO ] [bulba] Подключаюсь к 127.0.0.1:25577 как bulba_nav (offline, 1.21.11)...
+13:23:01.843 [INFO ] [bulba] Бульба в игре! Версия 1.21.11, позиция (496.5, 121, 509.5)
+NAV START обход стены без её разрушения
+NAV PASS обход стены без её разрушения: 5015 мс {"ok":true,"reason":"arrived","restarts":0,"ms":4338,"visitedNodes":155}
+NAV START добыча трёх брёвен за стеной
+NAV PASS добыча трёх брёвен за стеной: 7798 мс {"mined":3,"received":[{"name":"oak_log","count":3}]}
+NAV START установка блока с другой стороны стены
+13:23:20.137 [INFO ] [bulba] Стройка: поставил 1, на месте 1 из 1 (oak_planks)
+NAV PASS установка блока с другой стороны стены: 4653 мс {"placed":1}
+NAV START проход через закрытую деревянную дверь
+NAV PASS проход через закрытую деревянную дверь: 2067 мс {"ok":true,"reason":"arrived","restarts":0,"ms":1404,"visitedNodes":4}
+NAV START недоступный блок запоминается без повторного поиска
+NAV PASS недоступный блок запоминается без повторного поиска: 6650 мс {"firstMs":6044,"repeatMs":0,"firstRoute":{"label":"подход к видимой поверхности","ok":false,"reason":"no_path","restarts":1,"ms":6041,"visitedNodes":1242},"cooldown":true}
+NAV START обход лавы без потери здоровья
+NAV PASS обход лавы без потери здоровья: 3456 мс {"ok":true,"reason":"arrived","restarts":0,"ms":3001,"visitedNodes":45,"health":20}
+NAV START лестничный спуск с обратным подъёмом
+NAV PASS лестничный спуск с обратным подъёмом: 5871 мс {"dug":6,"depth":3,"returned":true}
+NAV START отмена после телепорта не возобновляет движение
+NAV PASS отмена после телепорта не возобновляет движение: 2057 мс {"stopped":true}
+NAV RESULT 8/8
+13:23:40.250 [INFO ] [bulba] Стоп: тест завершён
+13:23:40.252 [WARN ] [bulba] Соединение закрыто

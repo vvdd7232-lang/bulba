@@ -1,0 +1,102 @@
+{
+  "version": "1.21.11",
+  "at": "2026-10-31T13:23:01.023Z",
+  "tests": [
+    {
+      "name": "обход стены без её разрушения",
+      "ok": true,
+      "ms": 5015,
+      "detail": {
+        "ok": true,
+        "reason": "arrived",
+        "restarts": 0,
+        "ms": 4338,
+        "visitedNodes": 155
+      }
+    },
+    {
+      "name": "добыча трёх брёвен за стеной",
+      "ok": true,
+      "ms": 7798,
+      "detail": {
+        "mined": 3,
+        "received": [
+          {
+            "name": "oak_log",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "установка блока с другой стороны стены",
+      "ok": true,
+      "ms": 4653,
+      "detail": {
+        "placed": 1
+      }
+    },
+    {
+      "name": "проход через закрытую деревянную дверь",
+      "ok": true,
+      "ms": 2067,
+      "detail": {
+        "ok": true,
+        "reason": "arrived",
+        "restarts": 0,
+        "ms": 1404,
+        "visitedNodes": 4
+      }
+    },
+    {
+      "name": "недоступный блок запоминается без повторного поиска",
+      "ok": true,
+      "ms": 6650,
+      "detail": {
+        "firstMs": 6044,
+        "repeatMs": 0,
+        "firstRoute": {
+          "label": "подход к видимой поверхности",
+          "ok": false,
+          "reason": "no_path",
+          "restarts": 1,
+          "ms": 6041,
+          "visitedNodes": 1242
+        },
+        "cooldown": true
+      }
+    },
+    {
+      "name": "обход лавы без потери здоровья",
+      "ok": true,
+      "ms": 3456,
+      "detail": {
+        "ok": true,
+        "reason": "arrived",
+        "restarts": 0,
+        "ms": 3001,
+        "visitedNodes": 45,
+        "health": 20
+      }
+    },
+    {
+      "name": "лестничный спуск с обратным подъёмом",
+      "ok": true,
+      "ms": 5871,
+      "detail": {
+        "dug": 6,
+        "depth": 3,
+        "returned": true
+      }
+    },
+    {
+      "name": "отмена после телепорта не возобновляет движение",
+      "ok": true,
+      "ms": 2057,
+      "detail": {
+        "stopped": true
+      }
+    }
+  ],
+  "ok": true
+}
